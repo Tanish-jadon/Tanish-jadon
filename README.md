@@ -44,6 +44,12 @@ Building offline-first mobile apps, secure REST APIs & microservices, and practi
 | :--- | :--- | :--- |
 | **[BookMyDoc](https://github.com/Tanish-jadon/BookMyDoc)** | Full-stack medical appointment booking & prescription management platform with role-based workflows, JWT auth, and REST APIs. | Java · Spring Boot · Spring Security · JWT · React 18 · MySQL |
 
+<div align="center">
+
+[![BookMyDoc](https://github-readme-stats.vercel.app/api/pin/?username=Tanish-jadon&repo=BookMyDoc&hide_border=true&theme=transparent)](https://github.com/Tanish-jadon/BookMyDoc)
+
+</div>
+
 #### Ongoing Engineering Work (Private Repositories)
 - **Offline-First Android Apps** — Personal finance analytics, collaborative event/expense tracking, and residential building management apps built with **Java, MVVM, Room SQLite, Material 3, and Firebase Cloud Firestore**.
 - **Spring Boot Microservices** — Containerized multi-service backend with API Gateway, separate **PostgreSQL** databases, and **Docker Compose**.
