@@ -6,9 +6,10 @@
 
 Building offline-first mobile apps, secure REST APIs & microservices, and practical full-stack & ML solutions.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanishq_Jadon-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanishq-jadon/)
+[![Email](https://img.shields.io/badge/Email-tjadon2000%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tjadon2000@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Tanish--jadon-181717?style=flat-square&logo=github)](https://github.com/Tanish-jadon)
-[![Focus](https://img.shields.io/badge/Focus-Android%20%7C%20Spring%20Boot%20%7C%20ML-0A66C2?style=flat-square)](#featured-work)
-[![Repos](https://img.shields.io/github/followers/Tanish-jadon?label=Followers&style=flat-square&color=24292F)](https://github.com/Tanish-jadon?tab=followers)
+[![Followers](https://img.shields.io/github/followers/Tanish-jadon?label=Followers&style=flat-square&color=24292F)](https://github.com/Tanish-jadon?tab=followers)
 
 </div>
 
@@ -16,6 +17,7 @@ Building offline-first mobile apps, secure REST APIs & microservices, and practi
 
 ### About Me
 
+- Working at **CDAC** · Based in **Noida, India**
 - Building **Android applications** with Java, Material Design 3, MVVM, Room SQLite, and Firebase
 - Designing **Spring Boot REST APIs & microservices** with JWT security, JPA, PostgreSQL/MySQL, and Docker
 - Developing **full-stack web applications** using React and Spring Boot
@@ -65,5 +67,9 @@ Building offline-first mobile apps, secure REST APIs & microservices, and practi
 ---
 
 <div align="center">
+  <strong>Let's Connect:</strong>
+  <a href="https://www.linkedin.com/in/tanishq-jadon/">LinkedIn</a> ·
+  <a href="mailto:tjadon2000@gmail.com">tjadon2000@gmail.com</a>
+  <br />
   <sub>Thanks for stopping by! More open-source projects coming soon.</sub>
 </div>
